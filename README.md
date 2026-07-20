@@ -34,3 +34,18 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Environment
+
+This app requires an LLM API key. Create a file named `.env.local` at the project root and add the following variable:
+
+```
+LLM_API_KEY=your_api_key_here
+# Optional:
+# LLM_API_ENDPOINT=https://api.openai.com/v1/chat/completions
+# LLM_MODEL=gpt-4o-mini
+```
+
+Do NOT commit `.env.local` — the key must remain secret and never be exposed to the frontend.
+
+There is a `.env.example` file you can copy as a starting point.
